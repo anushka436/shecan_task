@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Can Foundation — Empowering Women, Transforming Communities</title>
+  <meta name="description" content="She Can Foundation is a non-profit dedicated to women empowerment through education, skill development, mentorship, and community initiatives. Join us to create lasting change." />
+  <meta name="keywords" content="women empowerment, NGO, education, skill development, community, volunteer, social impact" />
+  <meta name="author" content="She Can Foundation" />
+  <meta property="og:title" content="She Can Foundation — Empowering Women, Transforming Communities" />
+  <meta property="og:description" content="Creating opportunities through education, mentorship, skill development, and community initiatives." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══════════ Impact Banner ═══════════ -->
+  <div class="impact-banner" role="banner">
+    <span>Together we've empowered <strong>5,000+</strong> women across communities 🌱</span>
+  </div>
+
+  <!-- ═══════════ Navigation ═══════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar-inner">
+      <a href="#" class="navbar-brand" id="navbar-brand">
+        <div class="logo-icon">🌸</div>
+        <div class="brand-text">She <span>Can</span></div>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#stories">Stories</a>
+        <a href="#contact" class="btn btn-primary nav-cta" id="nav-donate-btn">Donate Now</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ Hero Section ═══════════ -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+    <!-- World Map Background -->
+    <div class="hero-world-map" aria-hidden="true"></div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-orange s1"></div>
+      <div class="shape shape-green s2"></div>
+      <div class="shape shape-blue s3"></div>
+      <div class="dot dot-orange d1"></div>
+      <div class="dot dot-green d2"></div>
+      <div class="dot dot-blue d3"></div>
+      <div class="dot dot-orange d4"></div>
+      <div class="dot dot-green d5"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <!-- Left: Content -->
+      <div class="hero-content">
+        <div class="section-badge">🌍 Non-Profit Organization</div>
+        <h1 id="hero-heading">
+          Empowering Women.<br />
+          <span class="highlight">Transforming Communities.</span>
+        </h1>
+        <p>
+          She Can Foundation is dedicated to creating opportunities through education, mentorship,
+          skill development, and community initiatives that help women build a brighter future.
+        </p>
+        <div class="hero-buttons">
+          <a href="#volunteer" class="btn btn-primary btn-pulse" id="hero-volunteer-btn">
+            <span>✋</span> Become a Volunteer
+          </a>
+          <a href="#about" class="btn btn-secondary" id="hero-learn-btn">
+            Learn More →
+          </a>
+        </div>
+        <div class="hero-stats-row">
+          <div class="hero-stat">
+            <div class="number" data-counter="5000" data-suffix="+">0</div>
+            <div class="label">Women Impacted</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-counter="100" data-suffix="+">0</div>
+            <div class="label">Volunteers</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-counter="50" data-suffix="+">0</div>
+            <div class="label">Programs</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Image Collage -->
+      <div class="hero-images" aria-hidden="true">
+        <div class="hero-img hero-img-1">
+          <img src="images/hero-women-learning.png" alt="Women learning together in a classroom" loading="eager" />
+        </div>
+        <div class="hero-img hero-img-2">
+          <img src="images/community-support.png" alt="Community support group activity" loading="eager" />
+        </div>
+        <div class="hero-img hero-img-3">
+          <img src="images/skill-development.png" alt="Skill development workshop" loading="eager" />
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="hero-float-el el-1">
+          <div class="icon">🎓</div>
+          <div>
+            <div style="font-size:0.8rem;color:var(--text-muted)">Education</div>
+            <div style="font-weight:700;">50+ Programs</div>
+          </div>
+        </div>
+        <div class="hero-float-el el-2">
+          <div class="icon">🤝</div>
+          <div>
+            <div style="font-size:0.8rem;color:var(--text-muted)">Community</div>
+            <div style="font-weight:700;">20+ Partners</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ About Section ═══════════ -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-green s4"></div>
+      <div class="shape shape-blue s5"></div>
+      <div class="dot dot-orange d4"></div>
+      <div class="dot dot-blue d6"></div>
+    </div>
+
+    <div class="container about-grid">
+      <!-- Left: Image -->
+      <div class="about-image-wrapper reveal-left">
+        <img src="images/about-image.png" alt="Women mentoring in community center" loading="lazy" />
+        <div class="image-accent" aria-hidden="true"></div>
+      </div>
+
+      <!-- Right: Content -->
+      <div class="about-content reveal-right">
+        <div class="section-badge green">🌿 About Us</div>
+        <h2 id="about-heading">Who We Are</h2>
+        <p>
+          She Can Foundation is a dedicated non-profit organization working to empower women
+          and girls through education, skill development, and community support programs. We
+          believe that when women thrive, entire communities are transformed.
+        </p>
+        <p>
+          Our holistic approach addresses the barriers that prevent women from reaching their
+          full potential — from access to education and mentorship to economic opportunities
+          and leadership development.
+        </p>
+
+        <div class="mission-vision">
+          <div class="mv-card">
+            <div class="mv-icon">🎯</div>
+            <h4>Our Mission</h4>
+            <p>To create equal opportunities for women through education, empowerment, and community-driven initiatives.</p>
+          </div>
+          <div class="mv-card">
+            <div class="mv-icon">🌟</div>
+            <h4>Our Vision</h4>
+            <p>A world where every woman has the resources and support to lead, learn, and thrive without barriers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="container" style="margin-top: 60px;">
+      <div class="stats-grid stagger-children reveal">
+        <div class="stat-card">
+          <div class="stat-number" data-counter="5000" data-suffix="+">0</div>
+          <div class="stat-label">Women Impacted</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-counter="100" data-suffix="+">0</div>
+          <div class="stat-label">Active Volunteers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-counter="50" data-suffix="+">0</div>
+          <div class="stat-label">Community Programs</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-counter="20" data-suffix="+">0</div>
+          <div class="stat-label">Partner Organizations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Impact Programs Section ═══════════ -->
+  <section class="programs" id="programs" aria-labelledby="programs-heading">
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-orange s3"></div>
+      <div class="shape shape-green s5"></div>
+      <div class="dot dot-green d5"></div>
+      <div class="dot dot-blue d3"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">🚀 Our Impact</div>
+        <h2 id="programs-heading">Programs That Transform Lives</h2>
+        <p>We run impactful programs designed to address the unique challenges women face, providing them with tools, knowledge, and support to succeed.</p>
+      </div>
+
+      <div class="programs-grid stagger-children reveal">
+        <!-- Card 1: Education -->
+        <div class="program-card" id="program-education">
+          <div class="program-icon">📚</div>
+          <h3>Education Programs</h3>
+          <p>From literacy classes to digital skills training, we provide comprehensive education programs that help women gain the knowledge they need to succeed in today's world.</p>
+          <span class="card-link">Learn More <span>→</span></span>
+        </div>
+
+        <!-- Card 2: Skill Development -->
+        <div class="program-card" id="program-skills">
+          <div class="program-icon">💡</div>
+          <h3>Skill Development</h3>
+          <p>Our vocational training and entrepreneurship programs equip women with practical skills — from tailoring and handicrafts to coding and business management.</p>
+          <span class="card-link">Learn More <span>→</span></span>
+        </div>
+
+        <!-- Card 3: Community Outreach -->
+        <div class="program-card" id="program-community">
+          <div class="program-icon">🤲</div>
+          <h3>Community Outreach</h3>
+          <p>We organize health camps, awareness drives, and community gatherings that strengthen local support networks and create lasting social change.</p>
+          <span class="card-link">Learn More <span>→</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Why Volunteer Section ═══════════ -->
+  <section class="volunteer" id="volunteer" aria-labelledby="volunteer-heading">
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-blue s4"></div>
+      <div class="shape shape-orange s5"></div>
+      <div class="dot dot-orange d1"></div>
+      <div class="dot dot-green d2"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge blue">💙 Join Our Team</div>
+        <h2 id="volunteer-heading">Why Volunteer With Us</h2>
+        <p>Volunteering with She Can Foundation is more than giving your time — it's an opportunity to create meaningful impact while growing as an individual.</p>
+      </div>
+
+      <div class="volunteer-grid stagger-children reveal">
+        <div class="volunteer-card" id="vol-difference">
+          <div class="vol-number">01</div>
+          <div>
+            <h3>Make a Real Difference</h3>
+            <p>Your time and effort directly impact the lives of women and girls, helping them access education, skills, and opportunities they wouldn't otherwise have.</p>
+          </div>
+        </div>
+
+        <div class="volunteer-card" id="vol-leadership">
+          <div class="vol-number">02</div>
+          <div>
+            <h3>Build Leadership Skills</h3>
+            <p>Take on meaningful responsibilities, lead projects, and develop essential leadership and communication skills that enhance your personal and professional growth.</p>
+          </div>
+        </div>
+
+        <div class="volunteer-card" id="vol-network">
+          <div class="vol-number">03</div>
+          <div>
+            <h3>Expand Your Network</h3>
+            <p>Connect with passionate individuals, industry professionals, and community leaders who share your commitment to social impact and positive change.</p>
+          </div>
+        </div>
+
+        <div class="volunteer-card" id="vol-change">
+          <div class="vol-number">04</div>
+          <div>
+            <h3>Contribute to Social Change</h3>
+            <p>Be part of a movement that's reshaping communities. Every volunteer hour contributes to building a more equitable and empowered society for future generations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Success Stories Section ═══════════ -->
+  <section class="stories" id="stories" aria-labelledby="stories-heading">
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-green s3"></div>
+      <div class="shape shape-orange s4"></div>
+      <div class="dot dot-blue d6"></div>
+      <div class="dot dot-orange d4"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">✨ Success Stories</div>
+        <h2 id="stories-heading">Stories of Transformation</h2>
+        <p>Hear from the incredible women whose lives have been changed through our programs and the dedicated volunteers who made it possible.</p>
+      </div>
+
+      <div class="stories-carousel reveal-scale">
+        <div class="stories-track" id="stories-track" style="transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);">
+          <!-- Story 1 -->
+          <div class="story-card" id="story-1">
+            <div class="story-avatar">
+              <img src="images/testimonial-1.png" alt="Portrait of Priya Sharma" loading="lazy" />
+            </div>
+            <div class="story-text">
+              <blockquote>
+                "She Can Foundation changed my life completely. Through their education program, I learned digital skills
+                that helped me start my own small business. Today, I'm financially independent and can support my family.
+                I'm forever grateful for the mentors who believed in me."
+              </blockquote>
+              <div class="story-meta">
+                <div>
+                  <div class="story-name">Priya Sharma</div>
+                  <div class="story-role">Entrepreneur & Program Graduate</div>
+                </div>
+                <div class="story-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 2 -->
+          <div class="story-card" id="story-2">
+            <div class="story-avatar">
+              <img src="images/testimonial-2.png" alt="Portrait of Meena Devi" loading="lazy" />
+            </div>
+            <div class="story-text">
+              <blockquote>
+                "At 45, I thought it was too late for me to learn new things. But the community outreach team encouraged me
+                to join the literacy program. Now I can read, write, and even help my grandchildren with their homework.
+                Age is truly just a number when you have the right support."
+              </blockquote>
+              <div class="story-meta">
+                <div>
+                  <div class="story-name">Meena Devi</div>
+                  <div class="story-role">Literacy Program Participant</div>
+                </div>
+                <div class="story-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 3 -->
+          <div class="story-card" id="story-3">
+            <div class="story-avatar">
+              <img src="images/testimonial-3.png" alt="Portrait of Ananya Patel" loading="lazy" />
+            </div>
+            <div class="story-text">
+              <blockquote>
+                "Volunteering with She Can Foundation during college was the best decision I ever made. I developed leadership
+                skills, built an amazing network, and most importantly, I saw firsthand how education can transform lives.
+                The experience shaped my career in social development."
+              </blockquote>
+              <div class="story-meta">
+                <div>
+                  <div class="story-name">Ananya Patel</div>
+                  <div class="story-role">Former Volunteer & Social Worker</div>
+                </div>
+                <div class="story-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="carousel-prev" aria-label="Previous story">←</button>
+          <div class="carousel-dots">
+            <button class="dot-btn active" aria-label="Go to story 1"></button>
+            <button class="dot-btn" aria-label="Go to story 2"></button>
+            <button class="dot-btn" aria-label="Go to story 3"></button>
+          </div>
+          <button class="carousel-btn" id="carousel-next" aria-label="Next story">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA Section ═══════════ -->
+  <section class="cta" id="contact" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-inner reveal-scale">
+        <!-- Floating shapes -->
+        <div class="cta-shapes" aria-hidden="true">
+          <div class="cta-shape cs1"></div>
+          <div class="cta-shape cs2"></div>
+          <div class="cta-shape cs3"></div>
+          <div class="cta-shape cs4"></div>
+        </div>
+
+        <h2 id="cta-heading">Together We Can Create<br />Lasting Change</h2>
+        <p>
+          Join thousands of volunteers, donors, and supporters who are helping women build brighter
+          futures. Your contribution — whether time, skills, or resources — creates ripples of
+          positive change across communities.
+        </p>
+        <div class="cta-buttons">
+          <a href="#volunteer" class="btn btn-white btn-pulse" id="cta-volunteer-btn">
+            <span>✋</span> Join as Volunteer
+          </a>
+          <a href="#" class="btn btn-green" id="cta-support-btn">
+            <span>💚</span> Support Our Mission
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Footer ═══════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">🌸</div>
+            <span>She Can Foundation</span>
+          </div>
+          <p>
+            Empowering women through education, mentorship, and community-driven initiatives.
+            Together, we're building a future where every woman can thrive.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" id="social-facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter" id="social-twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" id="social-instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" id="social-linkedin">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programs">Our Programs</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a href="#stories">Success Stories</a></li>
+            <li><a href="#contact">Donate</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#programs">Education</a></li>
+            <li><a href="#programs">Skill Development</a></li>
+            <li><a href="#programs">Community Outreach</a></li>
+            <li><a href="#programs">Mentorship</a></li>
+            <li><a href="#programs">Leadership</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col contact-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>
+              <div class="contact-icon">📍</div>
+              <div>123 Community Center Road,<br />New Delhi, India 110001</div>
+            </li>
+            <li>
+              <div class="contact-icon">📧</div>
+              <div>hello@shecanfoundation.org</div>
+            </li>
+            <li>
+              <div class="contact-icon">📞</div>
+              <div>+91 98765 43210</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>© 2026 She Can Foundation. All rights reserved. Made with 💛 for a better world.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
